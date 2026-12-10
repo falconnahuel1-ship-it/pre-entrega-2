@@ -6,51 +6,47 @@
     <title>Complejo Evangelístico Peniel</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/styles.css">
 </head>
-
 <body>
-    <header>
-        <a href="index.html">
-            <img src="img/logo-cep.png" alt="Logo de Complejo Evangelístico Peniel">
+    <header class="site-header">
+        <a class="site-logo" href="index.html">
+            <img src="assets/logo-cep.png" alt="Logo de Complejo Evangelístico Peniel">
         </a>
-        <nav>
+        <nav class="main-nav">
             <ul>
-                <li><a href="../index.html">Inicio</a></li>
-                <li><a href="nuestracasa.html">Nuestra Casa</a></li>
-                <li><a href="reuniones.html">Reuniones</a></li>
-                <li><a href="ministerios.html">Ministerios</a></li>
-                <li><a href="pedioracion.html">Pedí oración</a></li>
+                <li><a href="index.html" aria-current="page">Inicio</a></li>
+                <li><a href="pages/nuestracasa.html">Nuestra Casa</a></li>
+                <li><a href="pages/reuniones.html">Reuniones</a></li>
+                <li><a href="pages/ministerios.html">Ministerios</a></li>
+                <li><a href="pages/pedioracion.html">Pedí oración</a></li>
             </ul>
         </nav>
     </header>
     <main>
-        <h1>
-            Complejo Evangelístico Peniel
-        </h1>
-        <p>
-            Un lugar donde siempre me encontrarás
-        </p>
-        <figure>
-            <img src="img/fondo-hero.jpg" alt="Imagen de la congregación">
-            <figcaption>Complejo Evangelístico Peniel</figcaption>
-        </figure>
-        <section>
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">Bienvenidos a nuestra comunidad</p>
+                <h1>Complejo Evangelístico Peniel</h1>
+                <p class="hero-description">Un lugar donde siempre me encontrarás.</p>
+            </div>
+            <figure class="hero-image">
+                <img src="assets/fondo-hero.jpg" alt="Imagen de la congregación del Complejo Evangelístico Peniel">
+                <figcaption>Complejo Evangelístico Peniel</figcaption>
+            </figure>
+        </section>
+        <section class="content-section">
             <h2>Conocenos</h2>
-            <article>
-                <h3>
-                    Nuestro Complejo
-                </h3>
-                <p>
-                    El lugar que Dios nos dió
-                </p>
+            <article class="content-card">
+                <h3>Nuestro Complejo</h3>
+                <p>El lugar que Dios nos dio.</p>
             </article>
         </section>
     </main>
-    <footer>
-        Copyright © 2026 Complejo Evangelístico Peniel
-        <nav>
+    <footer class="site-footer">
+        <p>Copyright © 2026 Complejo Evangelístico Peniel</p>
+        <nav class="footer-nav" aria-label="Redes sociales">
             <a href="https://www.instagram.com/">Instagram</a>
             <a href="https://www.facebook.com/">Facebook</a>
         </nav>

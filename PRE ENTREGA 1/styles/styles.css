@@ -1,34 +1,222 @@
+/* ==============================
+   Variables de color
+================================= */
+:root {
+    --color-background: #F8F8F5;
+    --color-primary: #90A1A9;
+    --color-secondary: #536D78;
+    --color-accent: #C6AD8B;
+    --color-text: #28343A;
+    --color-white: #FFFFFF;
+}
+
+/* ==============================
+   Estilos generales
+================================= */
 html {
     font-size: 62.5%;
 }
 
 body {
-    background-color: #90A1A9;
-    color: #28343A;
+    margin: 0;
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: 'Manrope', sans-serif;
+    font-size: 1.6rem;
     font-weight: 400;
+    line-height: 1.6;
 }
 
-nav a {
-    color: #28343A;
-    text-decoration: none;
-}
-
-nav ul {
-    list-style: none;
+img {
+    max-width: 100%;
+    display: block;
 }
 
 h1, h2, h3 {
+    line-height: 1.2;
     font-weight: 700;
 }
 
-a{
-    font-weight: 400;
+h1 {
+    font-size: 4.2rem;
+}
+
+h2 {
+    font-size: 3.2rem;
+}
+
+h3 {
+    font-size: 2.2rem;
 }
 
 p {
-    font-weight: 500;
+    font-size: 1.6rem;
 }
 
-button {
+a {
+    color: var(--color-secondary);
     font-weight: 600;
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--color-text);
+}
+
+/* ==============================
+   Encabezado y navegación
+================================= */
+.site-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    padding: 2rem 6%;
+    background-color: var(--color-white);
+}
+
+.site-logo img {
+    width: 8rem;
+}
+
+.main-nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2.4rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.main-nav a {
+    color: var(--color-text);
+    font-size: 1.4rem;
+}
+
+.main-nav a[aria-current="page"] {
+    color: var(--color-secondary);
+    text-decoration: underline;
+    text-underline-offset: 0.5rem;
+}
+
+/* ==============================
+   Sección principal / Hero
+================================= */
+.hero {
+    padding: 6rem 6%;
+    background-color: var(--color-primary);
+}
+
+.hero-content {
+    max-width: 70rem;
+    margin: 0 auto 3rem;
+    text-align: center;
+}
+
+.eyebrow {
+    color: var(--color-white);
+    font-size: 1.3rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.hero h1,
+.hero-description {
+    color: var(--color-white);
+}
+
+.hero-image {
+    max-width: 110rem;
+    margin: 0 auto;
+}
+
+.hero-image img {
+    width: 100%;
+    max-height: 48rem;
+    border-radius: 1.2rem;
+    object-fit: cover;
+}
+
+.hero-image figcaption {
+    margin-top: 0.8rem;
+    color: var(--color-white);
+    font-size: 1.3rem;
+    text-align: center;
+}
+
+/* ==============================
+   Contenido y tarjetas
+================================= */
+.content-section {
+    max-width: 110rem;
+    margin: 0 auto;
+    padding: 6rem 6%;
+}
+
+.content-card {
+    margin: 2rem 0;
+    padding: 2.4rem;
+    border-radius: 1.2rem;
+    background-color: var(--color-white);
+}
+
+.content-card h3 {
+    margin-top: 0;
+}
+
+/* ==============================
+   Pie de página
+================================= */
+.site-footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.6rem;
+    padding: 2.4rem 6%;
+    background-color: var(--color-text);
+    color: var(--color-white);
+}
+
+.site-footer p {
+    margin: 0;
+    font-size: 1.3rem;
+}
+
+.footer-nav {
+    display: flex;
+    gap: 1.8rem;
+}
+
+.footer-nav a {
+    color: var(--color-white);
+    font-size: 1.3rem;
+}
+
+/* ==============================
+   Adaptación a pantallas pequeñas
+================================= */
+@media (max-width: 700px) {
+    .site-header {
+        flex-direction: column;
+    }
+
+    .main-nav ul {
+        justify-content: center;
+        gap: 1.4rem;
+    }
+
+    h1 {
+        font-size: 3.2rem;
+    }
+
+    h2 {
+        font-size: 2.6rem;
+    }
+
+    .site-footer {
+        flex-direction: column;
+        text-align: center;
+    }
 }
